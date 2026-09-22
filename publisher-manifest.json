@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5dff6ecb8bb51669636b439a",
+  "owner": "mfvxby",
+  "repo": "page-15072ca2ee68ecf16492805e",
+  "title": "Thuban",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "15072ca2ee68ecf16492805e",
+      "a": "Thuban",
+      "b": "机场官网线路发布页",
+      "entity": "Thuban",
+      "brand": "Thuban",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5172fa7a122ec59d048968a85f47bf4f56306963b342e6f7e77131a0636a0c88",
+      "content": {
+        "primary_entity": "Thuban",
+        "keyword1": "Thuban",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "Thuban 客户端覆盖主流平台，按设备类型选择对应版本即可。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "从基础版或旗舰版开始，按设备数量与流量需求选定 Thuban 套餐后配置订阅。",
+          "AI_CLOSING_TITLE": "选定套餐，配置订阅",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月流量从 100GB 到 1000GB，支持 3 到 20 台设备同时在线。旗舰版含 IPLC 专线游戏加速优化，团队版可定制企业路由。按年付方案分别为 ¥150/年、¥350/年与 ¥850/年，适合不同设备规模与流量消耗的用户。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备。按设备数量与流量消耗选择即可。",
+          "AI_FAQ_ANSWER_2": "支持按设备类型选择对应客户端，不同平台有各自的安装方式，建议根据所用设备查看客户端文档完成配置。",
+          "AI_FAQ_ANSWER_3": "旗舰版与团队版按年付较月付有明显优惠，例如旗舰版按年付 ¥350/年、团队版按年付 ¥850/年，长期使用按年付更划算。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时应用；基础版与团队版可按需选择普通线路或 VIP 高带宽节点。",
+          "AI_FAQ_ANSWER_5": "订阅配置完成后可在多个客户端中导入使用，具体步骤参考对应客户端的操作说明，按文档指引填入订阅地址即可。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐在流量和设备数量上有什么区别？",
+          "AI_FAQ_QUESTION_2": "Thuban 支持哪些客户端？",
+          "AI_FAQ_QUESTION_3": "按年付是否比月付更划算？",
+          "AI_FAQ_QUESTION_4": "游戏加速优化是哪一档套餐的权益？",
+          "AI_FAQ_QUESTION_5": "订阅配置后如何在客户端中使用？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "围绕套餐对比、设备需求与订阅周期，Thuban 的配置思路清晰直接。",
+          "AI_FEATURES_TITLE": "Thuban 特点",
+          "AI_FEATURE_TEXT_1": "基础版至团队版覆盖 100GB 到 1000GB 月流量，按实际用量挑选档位。",
+          "AI_FEATURE_TEXT_2": "3 至 20 台设备同时在线，手机、电脑与平板可按需组合使用。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线，团队版支持定制路由，按场景匹配线路方案。",
+          "AI_FEATURE_TITLE_1": "三档套餐可选",
+          "AI_FEATURE_TITLE_2": "多设备并行",
+          "AI_FEATURE_TITLE_3": "线路按需匹配",
+          "AI_GUIDE_INTRO": "从确定套餐到完成订阅配置，三步即可开始使用 Thuban。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "Thuban 提供基础版、旗舰版与团队版三档海外加速套餐，按流量与设备数量区分，支持常见客户端配置订阅。",
+          "AI_HERO_SUBTITLE": "三档套餐，按需选择",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更省",
+          "AI_HIGHLIGHT_2": "100GB 至 1000GB 流量可选",
+          "AI_HIGHLIGHT_3": "支持 3 至 20 台设备",
+          "AI_PLANS_INTRO": "基础版每月 ¥15 提供 100GB 流量与 3 台设备；旗舰版每月 ¥35 提供 300GB 流量与 5 台设备，含 IPLC 专线；团队版每月 ¥85 提供 1000GB 流量与 20 台设备。按年付分别为 ¥150/年、¥350/年与 ¥850/年。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版与团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数量与线路类型，满足日常使用场景。",
+          "AI_STEP_TEXT_3": "按对应客户端文档的指引导入订阅地址，完成配置后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Thuban 海外加速"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vbtfnyx.cn",
+    "host": "vbtfnyx.cn"
+  },
+  "file_hashes": {
+    "index.html": "419ee9e803e591114a8979b6642fd8738e8725c1bcada8869db7b75e7098f93a",
+    "sitemap.xml": "178a9c82004eac2955080bbf42188490a27509a1af579d6544aeb556859f8521",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a057e9b04dc860a546647da5efcc6c7c5d6a6ec54f9a799bc81722a77a9b18b8",
+    "robots.txt": "4edfe3094aaa28540d76e7ef776ef4aeee7f8f1dfb86ea8913718c963a9165d0",
+    "9a8bd5faf7c194d85013cd505a15f585.txt": "d69dac662f3d73c00c2ff887eece02b65b3c1cbc58e79c36dfb0d9f8ba3755bd"
+  },
+  "revision": "a280fd51d19b91b6af784ee064dfbef850741c4f399fba60a166839dd90bfd5c"
+}
